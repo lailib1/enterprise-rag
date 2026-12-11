@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/store.json
+evals/report.json
+evals/report.md
+evals/eval.log
+models.json
+scripts/pg_check.json
+scripts/live.json
